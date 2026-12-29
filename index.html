@@ -19,6 +19,7 @@
 
     <link rel="canonical" href="https://tomasdohodil.cz/reality/">
 
+    <link rel="stylesheet" href="/cookie-consent.css">
 </head>
 
 <body>
@@ -570,6 +571,40 @@
 <!-- Tvůj JS -->
 
 <script src="script.js"></script>
+
+
+<!-- TD-PHOTO COOKIE CONSENT -->
+<div class="td-cookie" id="tdCookie" role="dialog" aria-label="Nastavení soukromí" aria-live="polite">
+    <div class="td-cookie-heading">
+        <div class="td-cookie-icon">✦</div>
+        <h2>Vaše soukromí</h2>
+    </div>
+    <p>
+        Pro zapamatování vaší volby používáme nezbytné technické úložiště.
+        Pokud souhlasíte, budeme pomocí Google Analytics měřit návštěvnost a používání webu.
+    </p>
+    <div class="td-cookie-actions">
+        <button type="button" class="td-cookie-primary" id="tdCookieAccept">Přijmout vše</button>
+        <button type="button" id="tdCookieReject">Odmítnout volitelné</button>
+        <button type="button" id="tdCookieSettingsButton">Nastavení</button>
+    </div>
+    <div class="td-cookie-settings" id="tdCookieSettings">
+        <div class="td-cookie-option">
+            <div><strong>Nezbytné</strong><small>Zapamatování vašeho nastavení.</small></div>
+            <input type="checkbox" checked disabled>
+        </div>
+        <div class="td-cookie-option">
+            <div><strong>Analytika</strong><small>Google Analytics – návštěvnost webu.</small></div>
+            <input type="checkbox" id="tdCookieAnalytics">
+        </div>
+        <button type="button" class="td-cookie-primary" id="tdCookieSave" style="margin-top:15px;width:100%;">
+            Uložit nastavení
+        </button>
+    </div>
+</div>
+<button class="td-cookie-manage" id="tdCookieManage" type="button"
+        aria-label="Změnit nastavení soukromí" title="Nastavení soukromí">⚙</button>
+<script src="/cookie-consent.js"></script>
 
 </body>
 </html>
